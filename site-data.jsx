@@ -20,17 +20,30 @@ const SITE = {
 
 const NEWS = [
 {
-  date: "2026 · 10",
-  tag: "Paper published",
-  title: "Data Centres Asymmetrically Exacerbate Energy Burdens through Wholesale Price Increases and Regressive Grid Cost Shifting",
-  venue: "Nature Energy",
-  body: "Published in Nature Energy. The study quantifies how data-centre load growth raises wholesale electricity prices, shifts transmission costs across customer classes, and changes household energy burdens and distributional outcomes across the United States. Data and code are openly available.",
-  figure: "https://raw.githubusercontent.com/PEESEgroup/Data-Center-Equality/main/results/icon.png",
+  date: "2026 · 11",
+  tag: "Paper published · In the media",
+  title: "Our Nature Energy study on data center energy affordability and equality is covered by CBS News, Fortune, and the Cornell Chronicle",
+  venue: "Nature Energy · Data Centres Asymmetrically Exacerbate Energy Burdens through Wholesale Price Increases and Regressive Grid Cost Shifting",
+  body: "Our paper in Nature Energy drew national media attention. CBS News, Fortune, and the Cornell Chronicle reported on its central finding: as AI data centres drive up electricity demand, lower-income and rural households end up carrying a disproportionate share of the cost. The study quantifies how data-centre load growth raises wholesale electricity prices, shifts transmission costs across customer classes, and changes household energy burdens across the United States. Data and code are openly available.",
+  figure: "pictures/data-center-equality.png",
   links: [
-  { label: "Nature Energy", href: "https://www.nature.com/articles/s41560-026-02163-x" },
+  { label: "CBS News", href: "https://www.cbsnews.com/sanfrancisco/news/rising-energy-costs-ai-data-centers-lower-income-rural-households-study/" },
+  { label: "Fortune", href: "https://fortune.com/2026/11/22/ai-data-centers-power-grid-capacity/" },
+  { label: "Cornell Chronicle", href: "https://news.cornell.edu/stories/2026/11/data-centers-need-power-lower-income-rural-residents-pay-price" },
+  { label: "Nature Energy paper", href: "https://www.nature.com/articles/s41560-026-02163-x" },
   { label: "Code & data on GitHub", href: "https://github.com/PEESEgroup/Data-Center-Equality" }],
 
   featured: true
+},
+{
+  date: "2026 · 11",
+  tag: "Funding",
+  title: "Funding from frontier AI companies for AI for sustainability",
+  body: "I received funding from Anthropic, Google, and OpenAI through their programs for scientists, to advance AI for sustainability in power and energy systems.",
+  links: [
+  { label: "Anthropic · Claude for scientists", href: "https://claude.com/programs/team-plan-for-scientists" },
+  { label: "Google · Antigravity for science", href: "https://antigravity.google/use-cases/science/" },
+  { label: "OpenAI · ChatGPT for academic researchers", href: "https://help.openai.com/en/articles/20001406-chatgpt-for-academic-researchers" }]
 },
 {
   date: "2026 · 10",
